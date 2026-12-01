@@ -1,0 +1,71 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "<本案例任务要求摘要>",
+  "sections": [
+    {
+      "id": "S01",
+      "title": "<章节标题原文>",
+      "number": "1",
+      "level": 1,
+      "locator": "p07-b012",
+      "quote": "<原文逐字引用>"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "P0001",
+      "section_id": "S01",
+      "first_sentence": "<该段第一个完整句原文>",
+      "locator": "p07-b012",
+      "quote": "<原文逐字引用>"
+    }
+  ],
+  "tables": [
+    {
+      "id": "T01",
+      "locator": "p07-b012",
+      "page_range": "p.7",
+      "rows": 6,
+      "cols": 4,
+      "note": "<跨页续表起止页或 null>"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "F01",
+      "number": "(1)",
+      "locator": "p07-b012",
+      "quote": "<编号附近原文引用>",
+      "body_status": "<readable 或 missing>"
+    }
+  ],
+  "missing": [
+    {
+      "target": "<读不出的内容类型与条目>",
+      "locator": "p07-b012",
+      "reason": "<遮挡、无文字层、OCR低置信等原因>"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "<关键结构判断>",
+      "locator": "p07-b012",
+      "quote": "<原文逐字引用>"
+    }
+  ],
+  "verification": [
+    {"check": "<校验名称>", "result": "pass", "detail": "<说明>"}
+  ],
+  "uncertainty": [
+    {
+      "item": "<待人工确认内容>",
+      "reason": "<原因>"
+    }
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
