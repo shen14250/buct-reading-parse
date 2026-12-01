@@ -1,0 +1,51 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "<本案例任务要求摘要>",
+  "formulas": [
+    {
+      "id": "F01",
+      "number": "(1)",
+      "page": "p.3",
+      "latex": "<保真还原的 LaTeX，如 x_i^2 + \\sum_{k=1}^{n} \\alpha_k>",
+      "quote": "<公式附近原文逐字引用>",
+      "note": "<上下标难以判断时的说明或 null>"
+    }
+  ],
+  "symbols": [
+    {
+      "symbol": "<符号本身，如 x_i 或 \\alpha>",
+      "meaning": "<含义，取自论文定义>",
+      "first_occurrence": {"formula": "F01", "number": "(1)", "page": "p.3"}
+    }
+  ],
+  "unrecognized": [
+    {
+      "symbol": "<原样保留的字形或占位符>",
+      "position": {"formula": "F01", "page": "p.3"},
+      "reason": "<乱码、抹平、近似难区分等原因>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<待人工确认的符号或公式>",
+      "reason": "<原因>",
+      "action": "<需人工核对原文>"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "<符号含义或首现位置判断>",
+      "locator": "p.3 formula (1)",
+      "quote": "<原文逐字引用>"
+    }
+  ],
+  "verification": [
+    {"check": "<校验名称>", "result": "pass", "detail": "<说明>"}
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
