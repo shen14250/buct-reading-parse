@@ -1,0 +1,65 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "case_status": "complete",
+  "status_reason": "",
+  "task": "<本案例任务要求摘要>",
+  "title": "<抽取的论文标题原文>",
+  "title_page": "p.1",
+  "abstract": "<摘要全文原文>",
+  "sections": [
+    {
+      "id": "SEC01",
+      "title": "<章节标题原文>",
+      "number": "1",
+      "pages": "p.2-p.3",
+      "body": "<该章节正文原文>"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF001",
+      "page": "p.9",
+      "text": "<该条参考文献原文>",
+      "missing_fields": ["<读不出的字段，如 year>"]
+    }
+  ],
+  "coverage": {
+    "expected": {"title": 1, "abstract": 1, "sections": 5, "references": "<题面要求条目数或 null>"},
+    "found": {"title": 1, "abstract": 1, "sections": 5, "references": 12},
+    "missing": {"title": 0, "abstract": 0, "sections": 0, "references": 1},
+    "missing_pages": ["p.9"],
+    "detail": [
+      {
+        "target": "<缺失内容类型与条目>",
+        "page": "p.9",
+        "reason": "<无文字层、OCR失败、遮挡等原因>"
+      }
+    ]
+  },
+  "degradation_path": {
+    "detected": "no-text-layer",
+    "steps": ["render 200 dpi", "deskew", "mask header", "ocr"],
+    "note": "<逐条说明实际执行了哪些步骤与原因>"
+  },
+  "evidence": [
+    {
+      "claim": "<关键抽取判断>",
+      "page": "p.9",
+      "quote": "<原文逐字引用>"
+    }
+  ],
+  "verification": [
+    {"check": "<校验名称>", "result": "pass", "detail": "<说明>"}
+  ],
+  "uncertainty": [
+    {
+      "item": "<OCR低置信或明显错字位置>",
+      "reason": "<原因>",
+      "action": "<需人工确认>"
+    }
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
