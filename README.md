@@ -1,2 +1,13 @@
-# buct-reading-parse
-Reading-parse Skills for buct-20261126-01/02/03
+# 阅读解析主题 Skill 集
+
+本仓库为 Bohrium「产品赛」阅读解析主题的 3 个子任务各自提供一个聚焦版 Skill，沿用主题四目标（提得全 / 排得对 / 拆得清 / 核得回），并按子任务收紧输入输出字段。
+
+| 子任务 | 说明 | 目录 |
+|-|-|-|
+| buct-20261126-01 | 双栏 PDF 章节与表格定位（章节标题、每段首句、表格行列数、公式编号，p07-b012 定位，读不出标 missing） | `buct-20261126-01/` |
+| buct-20261126-02 | 扫描件正文抽取与缺口报告（标题/摘要/5 章节/参考文献，coverage 与降级路径） | `buct-20261126-02/` |
+| buct-20261126-03 | 公式与符号表复核（公式/编号/页，符号表三项，失真如实标注） | `buct-20261126-03/` |
+
+每个目录含：`SKILL.md`（技能本体）、`templates/result.json`（输出契约模板）、`README.md`。
+
+输出统一写入 `/app/output/result.json`，必含 `case_id`、`status`、`case_status`、`output_contract` 全部字段；无 `.py` 脚本，仅 UTF-8 文本。
